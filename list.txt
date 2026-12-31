@@ -161,3 +161,4 @@ FrostMaid / フロストメイド	SKYMY Workshop	avtr_f63f2e23-9632-46e1-aeb9-d8
 【しなの対応】レースクイーン	Seniti_Store	avtr_f9c7034a-4acc-49d7-8a32-fd8ffeb9125f	https://booth.pm/ja/items/6133778	4		2026-12-31	216
 【しなの＆桔梗対応】テックバニー	Seniti_Store	avtr_17864294-2edb-477c-bac5-db6d78e90d19	https://booth.pm/ja/items/6191248	3		2026-12-31	217
 【12アバター対応】ルーズシャツ	Seniti_Store	avtr_f47e9ae6-6bac-4bfd-9bfa-efa33c196a11	https://booth.pm/ja/items/6374548	4		2026-12-31	218
+【5アバター対応】『ビーストメイド&M.A.G -Beast Maid-』【MA対応】	ボブキャット工房	avtr_a91f09c3-6331-44b2-bf3c-e9b5ca4afc8e	https://booth.pm/ja/items/7196143	2		2026-12-31	225
