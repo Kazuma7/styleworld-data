@@ -157,3 +157,5 @@ FrostMaid / フロストメイド	SKYMY Workshop	avtr_f63f2e23-9632-46e1-aeb9-d8
 [VRchat] Heart Breaker	qpandorap	avtr_a7828e27-dd55-43d2-8d71-8caa81932263	https://booth.pm/ja/items/6015448	4		2026-12-31	211
 [VRchat] Lunamia	qpandorap	avtr_6d7ea9ea-6a8f-45c1-90ea-1fd294dd165b	https://booth.pm/ja/items/6689003	4		2026-12-31	212
 ::SALE:: 50% [VRchat] Pomeli	qpandorap	avtr_75b082b6-7e59-4bef-9a33-88a86d63829d	https://booth.pm/ja/items/9076667	4		2026-12-31	215
+【しなの対応】レースクイーン	Seniti_Store	avtr_f9c7034a-4acc-49d7-8a32-fd8ffeb9125f	https://booth.pm/ja/items/6133778	4		2026-12-31	216
+【12アバター対応】ルーズシャツ	Seniti_Store	avtr_f47e9ae6-6bac-4bfd-9bfa-efa33c196a11	https://booth.pm/ja/items/6374548	4		2026-12-31	218
