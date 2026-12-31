@@ -136,3 +136,24 @@ sugary angel【10アバター対応衣装】	ゆめうつつクローゼット	a
 [18モデル対応]衣装モデル『インキィ･バギィ』	Store*Snowlight	avtr_a4a4f66b-9259-4a46-a23b-f976c75ebfbc	https://booth.pm/ja/items/7398548	4		2026-12-30	183
 [20モデル対応]衣装モデル『ハング・ワイルド』	Store*Snowlight	avtr_c5a524e3-722f-492c-a046-25b1dd3ddcb0	https://booth.pm/ja/items/8014694	4		2026-12-30	185
 [21モデル対応]衣装モデル『フィールドギア:01』	Store*Snowlight	avtr_80a70dd2-3b18-4ef7-b8a1-c5fd32deefdd	https://booth.pm/ja/items/8683961	4		2026-12-30	186
+WinterGalStyle 　【複数アバター対応】	SKYMY Workshop	avtr_83b25e84-73f2-4e11-8cb7-eea9779c2f03	https://booth.pm/ja/items/6311924	3		2026-12-31	187
+SummerGalStyle	SKYMY Workshop	avtr_68551b6d-38d9-4cd1-9876-1aef1f44640e	https://booth.pm/ja/items/6733793	4		2026-12-31	188
+TsundereStreet /ツンデレストリート	SKYMY Workshop	avtr_cfec4603-15e3-4ba7-a72f-5158d1fd408c	https://booth.pm/ja/items/7740494	4		2026-12-31	190
+FrostMaid / フロストメイド	SKYMY Workshop	avtr_f63f2e23-9632-46e1-aeb9-d89ac3b60828	https://booth.pm/ja/items/8127622	4		2026-12-31	191
+🌟セール中🌟友禅繚乱  / YuzenRyoran	SKYMY Workshop	avtr_b2742133-4dd1-4792-bc36-eceff8b2f8b0	https://booth.pm/ja/items/9049044	4		2026-12-31	193
+👑 𝐑𝐨𝐜𝐨𝐜𝐨 𝐏𝐫𝐢𝐧𝐜𝐞 👑〈16アバター対応〉	こがねんち	avtr_678a0dae-3137-4df4-8037-dafde628c736	https://booth.pm/ja/items/7383478	4		2026-12-31	194
+🎩 Aristocratic Gothic 🎩〈19アバター対応〉	こがねんち	avtr_f54e14d9-702a-4bbe-8c56-b0f3e8b2ffa3	https://booth.pm/ja/items/7916326	4		2026-12-31	195
+🌼 Fleur de Printemps 🌼〈29アバター対応〉	こがねんち	avtr_16152317-f131-4acd-b1fa-6f3ec836ba09	https://booth.pm/ja/items/8070133	4		2026-12-31	196
+🌟 Rune Witch 🌟〈25アバター対応〉	こがねんち	avtr_253b4764-5d1a-437a-b269-d2fcb0ae55b6	https://booth.pm/ja/items/8933101	4		2026-12-31	198
+❄️ Snow Prince ❄️〈25アバター対応〉	こがねんち	avtr_3b4280c4-04cb-46e5-aa80-6c629a1d1dab	https://booth.pm/ja/items/9227934	4		2026-12-31	199
+【44アバター対応】アカデミアニット #AcademiaKnit	#あいかわらぼ	avtr_a332f28a-48c7-4be7-94fb-78c6895822ed	https://booth.pm/ja/items/6301469	4		2026-12-31	200
+【28↑アバター対応】SugaryMilk🎀シュガーリーミルク	#あいかわらぼ	avtr_c8648bf3-e771-40ff-af6b-0435dd70b45f	https://booth.pm/ja/items/8216027	4		2026-12-31	201
+【12/19日18:00RELEASE！】Cygnus-シグナス-【初日770円セール予定！】	#あいかわらぼ	avtr_b7877c66-0ec8-4455-ae68-1217ac0d2af1	https://booth.pm/ja/items/9186490	4		2026-12-31	202
+【9アバター対応】landmine vampire【VRChat想定】	Lala  à la made	avtr_231b8bd4-c00f-4d1c-b1dd-ab81ea6ad49c	https://booth.pm/ja/items/6216971	4		2026-12-31	203
+【✨VketWinter SALL中✨】🎀 Petit Cherie 🎀 プティ・シェリー【VRChat想定】	Lala  à la made	avtr_8072c3df-0995-4243-9230-f4e8562119aa	https://booth.pm/ja/items/9055768	4		2026-12-31	205
+[VRchat] Wash Splash	qpandorap	avtr_34d0f245-f89c-49e4-b639-1ca4b1d19cc5	https://booth.pm/ja/items/5268308	4		2026-12-31	206
+[VRchat] LostDino	qpandorap	avtr_d9d3e261-06cc-48eb-a785-4a64977bb336	https://booth.pm/ja/items/5447206	4		2026-12-31	207
+[VRchat] Swell (너울지다)	qpandorap	avtr_66b73b55-8982-4160-85fe-152a45f0812a	https://booth.pm/ja/items/5484500	4		2026-12-31	208
+[VRchat] Heart Breaker	qpandorap	avtr_a7828e27-dd55-43d2-8d71-8caa81932263	https://booth.pm/ja/items/6015448	4		2026-12-31	211
+[VRchat] Lunamia	qpandorap	avtr_6d7ea9ea-6a8f-45c1-90ea-1fd294dd165b	https://booth.pm/ja/items/6689003	4		2026-12-31	212
+::SALE:: 50% [VRchat] Pomeli	qpandorap	avtr_75b082b6-7e59-4bef-9a33-88a86d63829d	https://booth.pm/ja/items/9076667	4		2026-12-31	215
