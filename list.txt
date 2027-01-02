@@ -176,3 +176,4 @@ Praline【7-Avatars】	pontene	avtr_67460e4d-a4dd-42b4-a18e-75d4de154058	https:/
 【18アバター対応】衣装3Dモデル『Midnight Paws』	寺井カントリー|Terai Country	avtr_2396d061-d5fa-47a9-afbe-57c4da12550a	https://booth.pm/ja/items/9565604	4		2027-01-01	240
 Hiss 001	murr	avtr_b629731f-ba32-462a-99bf-5dd2ff497e20	https://booth.pm/ja/items/7767725	4		2027-01-01	241
 Hiss 503	murr	avtr_dad85851-48c8-4c5c-acb0-e7b9f5e58773	https://booth.pm/ja/items/8379761	4		2027-01-01	243
+Knead 503	murr	avtr_058ad496-afcb-4ce0-aac8-08c62cec56f1	https://booth.pm/ja/items/9170274	4		2027-01-01	244
